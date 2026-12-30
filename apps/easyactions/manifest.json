@@ -1,0 +1,19 @@
+{
+  "id": "easyactions",
+  "name": "EasyActions",
+  "author": "MaskAI",
+  "description": "Run GitHub Actions across a whole organization from one native window. Tick repositories, choose branches and pipelines, start them together after a clear confirmation, and follow them live. Works with your own self-hosted EasyActions server.",
+  "category": "dev",
+  "platforms": [
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/Mask-AI-FR/EasyAction",
+  "building": true,
+  "publishedAt": "2026-12-28T11:54:34Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
